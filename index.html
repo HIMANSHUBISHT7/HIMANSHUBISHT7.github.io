@@ -67,6 +67,7 @@
   h2 { font-size: 1.5rem; letter-spacing: -.01em; margin: 0 0 6px; }
   .sub { color: var(--muted); margin: 0 0 22px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; padding: 0; margin: 0; list-style: none; }
+  .grid.pairs { grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
           height: 100%; display: flex; flex-direction: column; box-shadow: var(--shadow); }
   @media (prefers-reduced-motion: no-preference) {
@@ -169,6 +170,24 @@
       </ul>
     </section>
 
+    <section id="achievements">
+      <h2>Achievements</h2>
+      <ul class="grid pairs">
+        <li><article class="card"><h3>600+ LeetCode problems</h3>
+          <p>Solved, practising data structures and algorithms.</p>
+          <div class="links"><a href="https://leetcode.com/u/user0886uG/">LeetCode profile</a></div></article></li>
+        <li><article class="card"><h3>4 live browser demos</h3>
+          <p>Course recommendation, disease prediction, plant disease and a temperature converter.</p>
+          <div class="links"><a href="#projects">See the projects</a></div></article></li>
+        <li><article class="card"><h3>DevPulse</h3>
+          <p>A full-stack activity tracker with automated tests, open source.</p>
+          <div class="links"><a href="https://github.com/HIMANSHUBISHT7/devpulse">Code</a></div></article></li>
+        <li><article class="card"><h3>AI/LLM Engineer Intern</h3>
+          <p>Document-processing tools with Python and LLM APIs at PlanCover.com.</p>
+          <div class="links"><a href="https://plancover.com">PlanCover</a></div></article></li>
+      </ul>
+    </section>
+
     <section id="work">
       <h2>Professional work</h2>
       <p class="sub">The code is the company's and stays private.</p>
@@ -181,9 +200,7 @@
         <li><a href="https://github.com/HIMANSHUBISHT7">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/himanshu-bisht-641414251/">LinkedIn</a></li>
         <li><a href="https://leetcode.com/u/user0886uG/">LeetCode</a></li>
-        <li><a href="https://stackoverflow.com/users/28876914/himanshu-bisht">Stack Overflow</a></li>
         <li><a href="https://www.kaggle.com/himanshubisht7">Kaggle</a></li>
-        <li><a href="https://huggingface.co/himanshu777777">Hugging Face</a></li>
       </ul>
     </section>
   </main>
